@@ -1,38 +1,48 @@
 # Awesome Skills
 
-A curated collection of reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/skills) — slash commands that extend Claude Code with custom workflows.
+A curated collection of [Claude Code plugins](https://docs.anthropic.com/en/docs/claude-code/plugins), each providing one or more reusable skills (slash commands).
 
-## What are Skills?
+## Plugins
 
-Skills are Markdown files stored in `.claude/skills/` that define custom slash commands for Claude Code. Each skill is a prompt template that Claude executes when you type `/<skill-name>` in the chat.
+| Plugin | Skill | Description |
+|--------|-------|-------------|
+| [impl-report](plugins/impl-report) | `/impl-report` | Generate a detailed implementation report with code excerpts and Mermaid diagrams |
 
-## Skills
+## Installation
 
-| Skill | Description |
-|-------|-------------|
-| _(more coming soon)_ | |
+Install a single plugin:
 
-## Usage
-
-Copy any skill file into your project's `.claude/skills/` directory (or the global `~/.claude/skills/` for cross-project use), then invoke it in Claude Code:
-
+```bash
+claude plugin install https://github.com/Aiziyou918/awesome-skills --plugin <plugin-name>
 ```
-/<skill-name>
+
+Example:
+
+```bash
+claude plugin install https://github.com/Aiziyou918/awesome-skills --plugin impl-report
 ```
 
 ## Structure
 
 ```
 awesome-skills/
-└── skills/
-    └── <skill-name>.md   # one file per skill
+├── plugins/
+│   └── <plugin-name>/
+│       ├── .claude-plugin/
+│       │   └── plugin.json
+│       ├── skills/
+│       │   └── <skill-name>/
+│       │       └── SKILL.md
+│       ├── LICENSE
+│       └── README.md
+└── README.md
 ```
 
 ## Contributing
 
 1. Fork this repo
-2. Add your skill under `skills/`
-3. Update the table above
+2. Create a new plugin directory under `plugins/` following the structure above
+3. Update the table in this README
 4. Open a PR
 
 ## License

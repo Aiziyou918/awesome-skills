@@ -1,0 +1,8 @@
+{
+  "name": "impl-report",
+  "version": "1.0.0",
+  "description": "Generate a detailed implementation report for a feature or module, output as Markdown with inline code excerpts and Mermaid diagrams",
+  "author": {
+    "name": "Aiziyou918"
+  }
+}
