@@ -1,0 +1,8 @@
+{
+  "name": "james-blog",
+  "version": "1.0.0",
+  "description": "Generate Hexo posts for James的成长之路 with Cloudflare R2 covers, watermarks, and Mermaid-to-image conversion",
+  "author": {
+    "name": "Aiziyou918"
+  }
+}

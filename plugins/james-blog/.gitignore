@@ -1,0 +1,7 @@
+# Local secrets — real keys live in ~/.james-blog/config.json
+config.local.json
+*.secret.json
+.env
+__pycache__/
+*.pyc
+.venv/

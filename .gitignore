@@ -14,3 +14,10 @@
 .claude/worktrees/
 .claude/tasks/
 .claude/teams/
+
+# Secrets and local blog-skill config (never commit)
+.james-blog/
+config.local.json
+*.secret.json
+.env
+.env.*
