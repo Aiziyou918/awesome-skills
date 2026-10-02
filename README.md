@@ -8,6 +8,8 @@ A curated collection of [Claude Code plugins](https://docs.anthropic.com/en/docs
 |--------|-------|-------------|
 | [impl-report](plugins/impl-report) | `/impl-report` | Generate a detailed implementation report with code excerpts and Mermaid diagrams |
 | [james-blog](plugins/james-blog) | `/james-blog` | Write Hexo posts for James的成长之路: covers, Mermaid-to-image, watermark, Cloudflare R2 |
+| [product-reel](plugins/product-reel) | `/product-reel` | Launch promos and timely social clips as one deterministic HTML film |
+| [story-reel](plugins/story-reel) | `/story-reel` | One story idea in, one film out (cartoon, pixel, paper halftone) |
 
 ## Installation
 
